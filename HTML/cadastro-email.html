@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Academia Digital</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/cadastro-email.css">
+</head>
+<body>
+  <script>if(localStorage.getItem('academiaDigitalDarkMode')==='1'){document.body ? document.body.classList.add('dark-mode') : document.documentElement.classList.add('dark-mode');}</script>
+  <header>
+   <div class="container">
+      <nav>
+        <a href="../HTML/index.html" class="logo">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#0f2d5e"/>
+            <path d="M2 17L12 22L22 17" stroke="#0f2d5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 12L12 17L22 12" stroke="#0f2d5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>ACADEMIA<br>DIGITAL</span>
+        </a>
+        <ul id="navMenu">
+          <li><a href="../HTML/index.html">Início</a></li>
+          <li><a href="../HTML/nossos-servicos.html">Serviços</a></li>
+          <li><a href="../HTML/blog.html">Blog</a></li>
+          <li><a href="../HTML/portifolio.html">Portfólio</a></li>
+          <li><a href="../HTML/faq.html">Depoimentos</a></li>
+          <li><a href="../HTML/sobre-nos.html">Sobre Nós</a></li>
+          <li><a href="../HTML/mapa-interativo.html">Localização</a></li>
+          <li><a href="../HTML/contactos.html">Contacto</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="../HTML/cadastro-email.html" class="btn">Entrar</a>
+          <button class="dark-toggle" id="darkModeToggle" aria-label="Ativar modo escuro">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+          <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section style="padding: 80px 0; min-height: 70vh; display: flex; align-items: center;">
+    <div class="container grid-2">
+      <div style="display: flex; align-items: center; justify-content: center;">
+        <img src="../GALERIA/login.jpg" alt="Login" style="max-width: 400px; width: 100%;">
+      </div>
+      <div class="card" style="max-width: 400px; margin: 0 auto;">
+        <h2 style="font-size: 28px; margin-bottom: 8px;">Bem-vindo de volta!</h2>
+        <p style="color: var(--cinza); margin-bottom: 30px;">Acesse sua conta para continuar.</p>
+
+        <form action="../HTML/404.html" method="get">
+          <div style="margin-bottom: 16px;">
+            <label>Email</label>
+            <input type="email" placeholder="seu@email.com" required>
+          </div>
+          <div style="margin-bottom: 16px;">
+            <label>Senha</label>
+            <input type="password" placeholder="••••" required>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 14px;">
+            <label style="display:flex; align-items:center; gap:6px;"><input type="checkbox"> Lembrar-me</label>
+            <a href="../HTML/404.html" style="color: var(--azul); text-decoration: none;">Esqueceu a senha?</a>
+          </div>
+          <button type="submit" class="btn" style="width: 100%;">Entrar</button>
+          <p style="text-align: center; margin-top: 16px; font-size: 14px;">
+            Não tem uma conta? <a href="../HTML/404.html" style="color: var(--azul);">Criar conta</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col about">
+          <a href="../HTML/index.html" class="logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#fff"/>
+              <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>ACADEMIA<br>DIGITAL</span>
+          </a>
+          <p>Conectamos você ao conhecimento que transforma vidas. Aprenda hoje, construa o amanhã.</p>
+          <ul class="contact-list">
+            <li><span class="icon-circle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Luanda, Angola</li>
+            <li><span class="icon-circle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>seguir@academiadigital.com</li>
+            <li><span class="icon-circle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></span>+244 936 756 819</li>
+            <li><span class="icon-circle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>Seg - Sex: 08h às 18h</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>RECURSOS <span class="underline"></span></h4>
+          <ul>
+            <li><a href="../HTML/explorar-conteudos.html">Artigos Acad&ecirc;micos</a></li>
+            <li><a href="../HTML/blog.html">Publica&ccedil;&otilde;es</a></li>
+            <li><a href="../HTML/portifolio.html">Portf&oacute;lio</a></li>
+            <li><a href="../HTML/faq.html">Perguntas Frequentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>SOLU&Ccedil;&Otilde;ES <span class="underline"></span></h4>
+          <ul>
+            <li><a href="../HTML/nossos-servicos.html">Servi&ccedil;os</a></li>
+            <li><a href="../HTML/portifolio.html">Biblioteca Digital</a></li>
+            <li><a href="../HTML/mapa-interativo.html">Mapa Interativo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>EMPRESA <span class="underline"></span></h4>
+          <ul>
+            <li><a href="../HTML/sobre-nos.html">Sobre N&oacute;s</a></li>
+            <li><a href="../HTML/contactos.html">Contacto</a></li>
+            <li><a href="../HTML/politica.html">Pol&iacute;tica de Privacidade</a></li>
+            <li><a href="../HTML/termos.html">Termos de Uso</a></li>
+          </ul>
+        </div>
+        <div class="footer-col newsletter">
+          <h4>RECEBA NOVIDADES <span class="underline"></span></h4>
+          <p>Assine nossa newsletter e receba conteúdos exclusivos, novidades e lançamentos.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Seu melhor e-mail" required>
+            <button type="submit" aria-label="Enviar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13"/></svg></button>
+          </form>
+          <div class="privacy-note">
+            <span class="icon-circle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span>
+            <p>Respeitamos sua privacidade. <br>Saiba mais em nossa <a href="../HTML/politica.html">Política de Privacidade</a>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Academia Digital. Todos os direitos reservados.</p>
+        <div class="secure-pay">
+          <span class="lock"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>Ambiente 100% seguro</span>
+          <div class="payment-icons"><span>VISA</span><span class="mc"></span><span>elo</span><span>AMEX</span><span>pix</span></div>
+        </div>
+        <div class="social">
+          <span>SIGA-NOS</span>
+          <div class="social-icons">
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 12a29 29 0 00.46 5.54 2.78 2.78 0 001.94 2C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-2A29 29 0 0023 12a29 29 0 00-.46-5.54z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="https://www.x.com" target="_blank" rel="noopener" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="../JS/main.js"></script>
+</body>
+</html>
