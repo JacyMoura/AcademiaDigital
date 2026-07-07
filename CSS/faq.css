@@ -1,0 +1,40 @@
+@import url('style.css');
+
+section { padding: 80px 0; }
+
+h2 { font-size: clamp(28px, 4vw, 36px); text-align: center; }
+
+.card > div:first-child {
+  font-size: 40px;
+  color: var(--azul);
+  margin-bottom: 12px;
+}
+
+.card img{
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: #e0e7ff;
+  border-radius: 50%;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #cbd5e1;
+  border-radius: 50%;
+}
+
+.dot.active { background: var(--azul); }

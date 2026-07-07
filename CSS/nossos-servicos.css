@@ -1,0 +1,59 @@
+@import url('style.css');
+
+section { padding: 80px 0; }
+
+h2 { font-size: clamp(28px, 4vw, 36px); margin-bottom: 8px; }
+
+/* Hero de serviços */
+.servicos-hero { padding-bottom: 0; }
+.servicos-hero .grid-2 { align-items: center; }
+.servicos-hero p.sub { color: var(--cinza); font-size: 16px; margin: 16px 0 24px; }
+.servicos-hero img { border-radius: var(--radius); width: 100%; }
+
+/* Cards de serviço */
+.servicos-grid { text-align: center; }
+.card-servico {
+  text-align: center;
+  transition: transform .2s, box-shadow .2s;
+}
+.card-servico:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0,0,0,0.08); }
+.card-servico h3 { margin-bottom: 8px; }
+.card-servico p { color: var(--cinza); font-size: 14px; }
+
+/* Como funciona */
+.como-funciona { background: var(--cinza-claro); border-radius: var(--radius); }
+.passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; text-align: center; }
+.passo { position: relative; padding: 0 12px; }
+.passo .numero {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: var(--azul-escuro); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; margin: 0 auto 16px;
+}
+.passo h4 { margin-bottom: 6px; }
+.passo p { color: var(--cinza); font-size: 14px; }
+
+/* Diferenciais */
+.diferenciais { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 40px; text-align: left; margin-top: 30px; }
+.diferencial-item { display: flex; gap: 12px; align-items: flex-start; }
+.diferencial-item p { margin: 0; color: var(--cinza); font-size: 14px; }
+.diferencial-item strong { display: block; color: var(--azul-escuro); }
+
+/* CTA final */
+.servicos-cta {
+  background: var(--azul-escuro);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  text-align: left;
+  gap: 20px;
+}
+.servicos-cta p { opacity: .85; margin-top: 6px; }
+
+@media (max-width: 968px) {
+  .passos { grid-template-columns: 1fr; }
+  .diferenciais { grid-template-columns: 1fr; }
+  .servicos-cta { flex-direction: column; text-align: center; }
+}
